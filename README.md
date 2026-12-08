@@ -14,5 +14,5 @@
 - Git & GitHub
 
 ## 📫 Contact
-- Email: gulamsamdani.aiml@gmail.com
+- Email: gulamsamdani216@gmail.com
 
